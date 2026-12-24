@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" role="img" aria-labelledby="title desc">
+  <title id="title">Dangling Docker images</title>
+  <desc id="desc">After a rebuild moves an image tag to a new image, the old image may have no tag. If no container references it, docker image prune can remove it. An image still referenced by a container is kept.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="570" rx="20" fill="#f8fafc"/>
+  <text x="550" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#0f172a">What makes an image dangling?</text>
+
+  <rect x="64" y="103" width="280" height="133" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="204" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1e3a8a">Rebuild image</text>
+  <text x="204" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#1e40af">Same repository tag</text>
+
+  <path d="M 350 170 L 406 170" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="420" y="103" width="280" height="133" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="560" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#92400e">Old image</text>
+  <text x="560" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#78350f">&lt;none&gt;:&lt;none&gt;</text>
+
+  <path d="M 706 170 L 762 170" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="776" y="103" width="260" height="133" rx="16" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <text x="906" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#334155">Container uses it?</text>
+  <text x="906" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#475569">Check references</text>
+
+  <path d="M 855 243 L 725 312" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M 958 243 L 958 312" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="772" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e40af">No</text>
+  <text x="982" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e40af">Yes</text>
+
+  <rect x="472" y="326" width="280" height="137" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="612" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#166534">Dangling image</text>
+  <text x="612" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#14532d">docker image prune</text>
+  <text x="612" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15803d">Removes it</text>
+
+  <rect x="788" y="326" width="248" height="137" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="912" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#991b1b">In use</text>
+  <text x="912" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#7f1d1d">Container references it</text>
+  <text x="912" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#b91c1c">Kept</text>
+
+  <text x="550" y="522" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#475569">Default prune removes images only when they are untagged and unused</text>
+</svg>

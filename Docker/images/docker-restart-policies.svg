@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590" role="img" aria-labelledby="title desc">
+  <title id="title">Docker container restart policies</title>
+  <desc id="desc">No does not restart. On-failure restarts after a non-zero exit only. Always restarts after any exit and resumes after a daemon restart following a manual stop. Unless-stopped restarts after any exit but stays stopped after a manual stop, including across daemon restarts.</desc>
+  <rect width="1100" height="590" rx="20" fill="#f8fafc"/>
+  <text x="550" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#0f172a">Docker restart policies</text>
+
+  <rect x="46" y="85" width="1008" height="64" rx="12" fill="#334155"/>
+  <text x="172" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">Policy</text>
+  <text x="437" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">Exit code 0</text>
+  <text x="669" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">Non-zero exit</text>
+  <text x="912" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Manual stop, then</text>
+  <text x="912" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">daemon restart</text>
+
+  <rect x="46" y="158" width="1008" height="83" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="172" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#334155">no</text>
+  <text x="437" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Stay stopped</text>
+  <text x="669" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Stay stopped</text>
+  <text x="912" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Stay stopped</text>
+
+  <rect x="46" y="249" width="1008" height="83" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="172" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#334155">on-failure</text>
+  <text x="437" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Stay stopped</text>
+  <text x="669" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#15803d">Restart</text>
+  <text x="912" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Stay stopped</text>
+
+  <rect x="46" y="340" width="1008" height="83" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="172" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#334155">always</text>
+  <text x="437" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#15803d">Restart</text>
+  <text x="669" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#15803d">Restart</text>
+  <text x="912" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#15803d">Restart</text>
+
+  <rect x="46" y="431" width="1008" height="83" rx="11" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="172" y="483" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#334155">unless-stopped</text>
+  <text x="437" y="483" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#15803d">Restart</text>
+  <text x="669" y="483" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#15803d">Restart</text>
+  <text x="912" y="483" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b91c1c">Stay stopped</text>
+
+  <text x="550" y="553" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#475569">A manual stop prevents an immediate automatic restart</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-labelledby="title desc">
+  <title id="title">Docker image immutability</title>
+  <desc id="desc">Three read-only image layers sit below a writable container layer. A changed file is copied from the image into the writable layer, leaving the image unchanged.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="550" rx="20" fill="#f8fafc"/>
+  <text x="500" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#0f172a">Why Docker images stay immutable</text>
+
+  <rect x="76" y="98" width="560" height="100" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="110" y="136" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1e3a8a">Container writable layer</text>
+  <text x="110" y="169" font-family="Arial, sans-serif" font-size="18" fill="#1e40af">Modified and new files are stored here</text>
+
+  <rect x="76" y="226" width="560" height="74" rx="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="110" y="272" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#334155">Image layer 3 · read-only</text>
+  <rect x="76" y="312" width="560" height="74" rx="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="110" y="358" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#334155">Image layer 2 · read-only</text>
+  <rect x="76" y="398" width="560" height="74" rx="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="110" y="444" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#334155">Image layer 1 · read-only</text>
+
+  <path d="M 660 350 C 790 350, 790 166, 660 166" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="825" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1e40af">Copy-on-write</text>
+  <text x="825" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">Change the copy,</text>
+  <text x="825" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">not the image</text>
+
+  <text x="356" y="510" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#475569">Each container gets its own writable layer above the same image</text>
+</svg>

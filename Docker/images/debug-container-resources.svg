@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" role="img" aria-labelledby="title desc">
+  <title id="title">Debugging a Docker container with high CPU or memory usage</title>
+  <desc id="desc">The workflow starts with docker stats, then checks processes with docker top, reviews logs and OOM status, and finally fixes the application and sets resource limits.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="570" rx="20" fill="#f8fafc"/>
+  <text x="550" y="51" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#0f172a">Debug high CPU or memory usage</text>
+
+  <rect x="61" y="96" width="442" height="150" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="282" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1e3a8a">1. Measure</text>
+  <text x="282" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#1e40af">docker stats</text>
+  <text x="282" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">CPU · memory · process count</text>
+
+  <rect x="597" y="96" width="442" height="150" rx="16" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="818" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#3730a3">2. Find the process</text>
+  <text x="818" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#4338ca">docker top</text>
+  <text x="818" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">Optional: top or htop inside</text>
+
+  <path d="M 507 171 L 582 171" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M 818 250 L 818 283" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="597" y="297" width="442" height="150" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="818" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#92400e">3. Check evidence</text>
+  <text x="818" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#92400e">docker logs · OOM status</text>
+  <text x="818" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">Look for errors or memory kills</text>
+
+  <rect x="61" y="297" width="442" height="150" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="282" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#166534">4. Fix and limit</text>
+  <text x="282" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#15803d">Application · CPU · memory</text>
+  <text x="282" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">docker run or docker update</text>
+
+  <path d="M 593 372 L 518 372" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="550" y="513" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#475569">Set limits after identifying what consumes the resources</text>
+</svg>
